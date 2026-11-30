@@ -1,5 +1,12 @@
 # Changelog
 
+## [12.2.0](https://github.com/AtB-AS/config-specs/compare/v12.1.0...v12.2.0) (2026-11-30)
+
+
+### Features
+
+* deprecate operator benefits ([#205](https://github.com/AtB-AS/config-specs/issues/205)) ([def1dfd](https://github.com/AtB-AS/config-specs/commit/def1dfd3e05e2a75fbcbcda59aa8d2fab3a0790e))
+
 ## [12.1.0](https://github.com/AtB-AS/config-specs/compare/v12.0.0...v12.1.0) (2026-11-23)
 
 
