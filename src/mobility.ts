@@ -47,6 +47,7 @@ const deprecatedNotActiveText = {
 
 export const OperatorBenefit = z.object({
   id: OperatorBenefitId,
+  /** @deprecated No longer read by the app. Kept for older app versions. */
   imageWhenActive: z.string().optional(),
   /** @deprecated From app version 1.94. Use the title from the benefit service instead. */
   headingWhenActive: LanguageAndTextTypeArray.optional().meta(
@@ -111,7 +112,9 @@ export const MobilityOperator = z.object({
     })
     .optional()
     .describe('modeled 1-1 like brandAssets in EnTur mobility API'),
+  /** @deprecated No longer read by the app. Kept for older app versions. */
   isDeepIntegrationEnabled: z.boolean().default(false),
+  /** @deprecated No longer read by the app. Kept for older app versions. */
   ageLimit: z.number().int().positive().optional(),
   appUrl: z
     .object({
@@ -119,6 +122,7 @@ export const MobilityOperator = z.object({
       android: z.string().url(),
     })
     .optional(),
+  /** @deprecated No longer read by the app. Kept for older app versions. */
   rentalAppUriQueryParams: z.string().optional(),
   support: z
     .object({
