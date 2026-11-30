@@ -19,32 +19,28 @@ export const FormFactor = z.union([
 ]);
 export type FormFactorType = z.infer<typeof FormFactor>;
 
+/** @deprecated From app version 1.94. No longer in use. Only needed for app version 1.93 and below. */
 export const OperatorBenefitId = z.union([
   z.literal('free-unlock'),
   z.literal('free-use'),
   z.literal('single-unlock'),
 ]);
 
+/** @deprecated From app version 1.94. No longer in use. Only needed for app version 1.93 and below. */
 export type OperatorBenefitIdType = z.infer<typeof OperatorBenefitId>;
 
 export const PriceAdjustmentEnum = z.enum(['FREE_UNLOCK', 'FREE_MINUTES']);
 export type PriceAdjustmentEnumType = z.infer<typeof PriceAdjustmentEnum>;
 
+/** @deprecated From app version 1.94. No longer in use. Only needed for app version 1.93 and below. */
 export const OperatorBenefit = z.object({
   id: OperatorBenefitId,
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   imageWhenActive: z.string().optional(),
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   headingWhenActive: LanguageAndTextTypeArray.optional(),
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   descriptionWhenActive: LanguageAndTextTypeArray,
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   imageWhenNotActive: z.string().optional(),
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   headingWhenNotActive: LanguageAndTextTypeArray.optional(),
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   descriptionWhenNotActive: LanguageAndTextTypeArray,
-  /** @deprecated No longer read by the app. Kept for older app versions. */
   callToAction: z.object({
     url: z.string(),
     name: LanguageAndTextTypeArray.optional(),
@@ -53,6 +49,7 @@ export const OperatorBenefit = z.object({
   formFactors: z.array(FormFactor).nonempty(),
 });
 
+/** @deprecated From app version 1.94. No longer in use. Only needed for app version 1.93 and below. */
 export type OperatorBenefitType = z.infer<typeof OperatorBenefit>;
 
 export const PriceAdjustment = z.object({
@@ -78,7 +75,12 @@ export const MobilityOperator = z.object({
   name: z.string().nonempty(),
   showInApp: z.boolean().default(false),
   formFactors: z.array(FormFactor).nonempty(),
-  benefits: z.array(OperatorBenefit).optional().default([]),
+  /** @deprecated From app version 1.94. No longer in use. */
+  benefits: z.array(OperatorBenefit).optional().default([]).meta({
+    deprecated: true,
+    description:
+      'Deprecated from app version 1.94: no longer in use. Only needed for app version 1.93 and below.',
+  }),
   priceAdjustments: PriceAdjustmentsByFormFactor.optional(),
   brandAssets: z
     .object({

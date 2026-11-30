@@ -45,6 +45,8 @@
             }
           },
           "benefits": {
+            "deprecated": true,
+            "description": "Deprecated from app version 1.94: no longer in use. Only needed for app version 1.93 and below.",
             "default": [],
             "type": "array",
             "items": {
