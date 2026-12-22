@@ -1,5 +1,13 @@
 # Changelog
 
+## [12.2.0](https://github.com/AtB-AS/config-specs/compare/v12.1.0...v12.2.0) (2026-12-22)
+
+
+### Features
+
+* Add FareZoneGroup type in reference data ([#208](https://github.com/AtB-AS/config-specs/issues/208)) ([d902a39](https://github.com/AtB-AS/config-specs/commit/d902a39c3a616a2810d33c7aa0cac5de68a9c358))
+* deprecate operator benefits ([#205](https://github.com/AtB-AS/config-specs/issues/205)) ([def1dfd](https://github.com/AtB-AS/config-specs/commit/def1dfd3e05e2a75fbcbcda59aa8d2fab3a0790e))
+
 ## [12.1.0](https://github.com/AtB-AS/config-specs/compare/v12.0.0...v12.1.0) (2026-11-23)
 
 
