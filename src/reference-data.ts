@@ -96,6 +96,17 @@ export const FareZone = z.object({
   isDefault: z.boolean().optional(),
 });
 
+/**
+ * A named group of fare zones, from NeTEx GroupOfTariffZones. 
+ */
+export const FareZoneGroup = z.object({
+  id: z.string(),
+  name: LanguageAndTextType,
+  alternativeNames: LanguageAndTextTypeArray.optional(),
+  version: z.string(),
+  zones: z.array(z.string()),
+});
+
 export const CityZone = z.object({
   id: z.string(),
   name: z.string(),
@@ -130,6 +141,7 @@ export const UserProfile = z.object({
 export const ReferenceData = z.object({
   preassignedFareProducts_v2: z.array(PreassignedFareProduct),
   fareZones: z.array(FareZone),
+  fareZoneGroups: z.array(FareZoneGroup).optional(),
   userProfiles: z.array(UserProfile),
   cityZones: z.array(CityZone).optional(),
   carPoolingZones: z.array(CarPoolingZone).optional(),
@@ -152,6 +164,7 @@ export type PreassignedFareProduct = z.infer<typeof PreassignedFareProduct>;
 export type TariffZone = z.infer<typeof TariffZone>;
 
 export type FareZone = z.infer<typeof FareZone>;
+export type FareZoneGroup = z.infer<typeof FareZoneGroup>;
 export type CityZone = z.infer<typeof CityZone>;
 export type CarPoolingZone = z.infer<typeof CarPoolingZone>;
 export type UserProfile = z.infer<typeof UserProfile>;

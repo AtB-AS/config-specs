@@ -120,5 +120,22 @@
         ]
       }
     }
+  ],
+  "fareZoneGroups": [
+    {
+      "id": "ATB:GroupOfTariffZones:1",
+      "name": {
+        "lang": "nob",
+        "value": "Alle soner"
+      },
+      "alternativeNames": [
+        {
+          "lang": "eng",
+          "value": "All zones"
+        }
+      ],
+      "version": "1",
+      "zones": ["ATB:FareZone:10", "ATB:FareZone:11"]
+    }
   ]
 }
